@@ -1,78 +1,7 @@
 {
-  "last_updated": "2026-12-03T12:49:41.999528+00:00",
+  "last_updated": "2026-12-04T19:25:04.579382+00:00",
   "daily": {
-    "new_entries": [
-      {
-        "symbol": "BHARATFORG",
-        "entry_price": 1830.0,
-        "stop_loss": 1783.7316274044697,
-        "breakout_date": "2026-11-30",
-        "humble_date": "2026-12-02",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 1848.9000244140625
-      },
-      {
-        "symbol": "BLUESTARCO",
-        "entry_price": 1760.0,
-        "stop_loss": 1738.0701282366024,
-        "breakout_date": "2026-11-19",
-        "humble_date": "2026-11-27",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 1849.800048828125
-      },
-      {
-        "symbol": "COHANCE",
-        "entry_price": 520.4500122070312,
-        "stop_loss": 490.39142065959993,
-        "breakout_date": "2026-11-25",
-        "humble_date": "2026-12-02",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 520.0
-      },
-      {
-        "symbol": "MAXHEALTH",
-        "entry_price": 1110.0,
-        "stop_loss": 1056.2375270856257,
-        "breakout_date": "2026-11-16",
-        "humble_date": "2026-11-30",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 1107.699951171875
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "entry_price": 1248.0,
-        "stop_loss": 1218.6565503568354,
-        "breakout_date": "2026-11-03",
-        "humble_date": "2026-11-26",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 1277.800048828125
-      },
-      {
-        "symbol": "SRF",
-        "entry_price": 2630.0,
-        "stop_loss": 2566.0993889553965,
-        "breakout_date": "2026-11-30",
-        "humble_date": "2026-12-01",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 2621.699951171875
-      },
-      {
-        "symbol": "VOLTAS",
-        "entry_price": 1214.300048828125,
-        "stop_loss": 1188.569035043691,
-        "breakout_date": "2026-11-19",
-        "humble_date": "2026-11-27",
-        "entry_date": "2026-12-03",
-        "support_level": "EMA10",
-        "breakout_high": 1262.4000244140625
-      }
-    ],
+    "new_entries": [],
     "humble_zone": [
       {
         "symbol": "AFCONS",
@@ -953,20 +882,6 @@
     "new_entries": [],
     "humble_zone": [
       {
-        "symbol": "CUB",
-        "breakout_date": "2026-11-16",
-        "humble_date": "2026-11-23",
-        "support_level": "EMA20",
-        "breakout_high": 253.99000549316406
-      },
-      {
-        "symbol": "IOC",
-        "breakout_date": "2026-11-02",
-        "humble_date": "2026-11-30",
-        "support_level": "EMA10",
-        "breakout_high": 151.83999633789062
-      },
-      {
         "symbol": "JSWCEMENT",
         "breakout_date": "2026-11-02",
         "humble_date": "2026-11-23",
@@ -1020,7 +935,7 @@
         "symbol": "ACUTAAS",
         "breakout_date": "2026-10-26",
         "support_level": "EMA10",
-        "breakout_high": 4232.7998046875
+        "breakout_high": 4249.0
       },
       {
         "symbol": "AFFLE",
@@ -1032,7 +947,7 @@
         "symbol": "ANURAS",
         "breakout_date": "2026-11-09",
         "support_level": "EMA10",
-        "breakout_high": 1380.300048828125
+        "breakout_high": 1390.300048828125
       },
       {
         "symbol": "BAJAJHLDNG",
@@ -1068,12 +983,6 @@
         "breakout_date": "2026-11-16",
         "support_level": "EMA10",
         "breakout_high": 34.95000076293945
-      },
-      {
-        "symbol": "CIEINDIA",
-        "breakout_date": "2026-11-30",
-        "support_level": "EMA10",
-        "breakout_high": 417.0
       },
       {
         "symbol": "COHANCE",
@@ -1112,10 +1021,16 @@
         "breakout_high": 2429.89990234375
       },
       {
+        "symbol": "FORCEMOT",
+        "breakout_date": "2026-11-30",
+        "support_level": "EMA10",
+        "breakout_high": 23360.0
+      },
+      {
         "symbol": "GLENMARK",
         "breakout_date": "2026-11-02",
         "support_level": "EMA10",
-        "breakout_high": 2956.39990234375
+        "breakout_high": 3041.0
       },
       {
         "symbol": "ICICIBANK",
@@ -1127,7 +1042,7 @@
         "symbol": "IGIL",
         "breakout_date": "2026-10-19",
         "support_level": "EMA10",
-        "breakout_high": 503.0
+        "breakout_high": 503.3999938964844
       },
       {
         "symbol": "INDGN",
@@ -1145,7 +1060,13 @@
         "symbol": "INOXINDIA",
         "breakout_date": "2026-11-16",
         "support_level": "EMA10",
-        "breakout_high": 2336.0
+        "breakout_high": 2371.39990234375
+      },
+      {
+        "symbol": "IOC",
+        "breakout_date": "2026-11-02",
+        "support_level": "EMA10",
+        "breakout_high": 151.83999633789062
       },
       {
         "symbol": "IREDA",
@@ -1193,7 +1114,7 @@
         "symbol": "MAXHEALTH",
         "breakout_date": "2026-11-16",
         "support_level": "EMA10",
-        "breakout_high": 1110.0
+        "breakout_high": 1115.4000244140625
       },
       {
         "symbol": "MSUMI",
@@ -1205,7 +1126,7 @@
         "symbol": "PETRONET",
         "breakout_date": "2026-11-02",
         "support_level": "EMA10",
-        "breakout_high": 336.29998779296875
+        "breakout_high": 345.0
       },
       {
         "symbol": "PNB",
@@ -1256,6 +1177,16 @@
         "breakout_high": 713.8499755859375
       },
       {
+        "symbol": "TATACHEM",
+        "breakout_date": "2026-11-30",
+        "breakout_high": 735.0
+      },
+      {
+        "symbol": "TATAINVEST",
+        "breakout_date": "2026-11-30",
+        "breakout_high": 671.6500244140625
+      },
+      {
         "symbol": "TECHM",
         "breakout_date": "2026-10-12",
         "support_level": "EMA10",
@@ -1289,7 +1220,7 @@
       {
         "symbol": "ABDL",
         "entry_price": 757.7000122070312,
-        "stop_loss": 766.2357414843383,
+        "stop_loss": 762.2357414843383,
         "breakout_date": "2026-09-21",
         "humble_date": "2026-10-19",
         "entry_date": "2026-11-09",
@@ -1299,7 +1230,7 @@
       {
         "symbol": "ATHERENERG",
         "entry_price": 1756.0,
-        "stop_loss": 1769.5174457647754,
+        "stop_loss": 1763.881082128412,
         "breakout_date": "2026-04-06",
         "humble_date": "2026-09-21",
         "entry_date": "2026-10-26",
@@ -1309,7 +1240,7 @@
       {
         "symbol": "COFORGE",
         "entry_price": 1826.0,
-        "stop_loss": 1998.495370867897,
+        "stop_loss": 2008.8590072315333,
         "breakout_date": "2026-07-27",
         "humble_date": "2026-09-21",
         "entry_date": "2026-09-28",
@@ -1319,7 +1250,7 @@
       {
         "symbol": "CUPID",
         "entry_price": 93.7300033569336,
-        "stop_loss": 357.61671936615477,
+        "stop_loss": 359.5712648207002,
         "breakout_date": "2025-07-14",
         "humble_date": "2026-01-19",
         "entry_date": "2026-04-06",
@@ -1329,7 +1260,7 @@
       {
         "symbol": "CYIENT",
         "entry_price": 1155.5,
-        "stop_loss": 1161.865290028445,
+        "stop_loss": 1163.992553877877,
         "breakout_date": "2026-08-24",
         "humble_date": "2026-11-02",
         "entry_date": "2026-11-16",
@@ -1339,7 +1270,7 @@
       {
         "symbol": "DIVISLAB",
         "entry_price": 9780.0,
-        "stop_loss": 10773.387874666956,
+        "stop_loss": 10802.478783757866,
         "breakout_date": "2026-07-13",
         "humble_date": "2026-10-12",
         "entry_date": "2026-10-26",
@@ -1349,7 +1280,7 @@
       {
         "symbol": "GLAND",
         "entry_price": 3132.800048828125,
-        "stop_loss": 3193.09005961514,
+        "stop_loss": 3187.01730570889,
         "breakout_date": "2026-05-18",
         "humble_date": "2026-10-19",
         "entry_date": "2026-11-02",
@@ -1359,7 +1290,7 @@
       {
         "symbol": "HCLTECH",
         "entry_price": 1424.0999755859375,
-        "stop_loss": 1366.7161827963612,
+        "stop_loss": 1377.6798280378384,
         "breakout_date": "2026-10-12",
         "humble_date": "2026-11-09",
         "entry_date": "2026-11-23",
@@ -1379,7 +1310,7 @@
       {
         "symbol": "LAURUSLABS",
         "entry_price": 2405.5,
-        "stop_loss": 2291.472753498754,
+        "stop_loss": 2298.5636625896636,
         "breakout_date": "2026-05-04",
         "humble_date": "2026-10-19",
         "entry_date": "2026-10-26",
@@ -1389,7 +1320,7 @@
       {
         "symbol": "PAYTM",
         "entry_price": 1939.9000244140625,
-        "stop_loss": 1729.2863855193373,
+        "stop_loss": 1726.1954764284283,
         "breakout_date": "2026-08-10",
         "humble_date": "2026-10-05",
         "entry_date": "2026-11-09",
@@ -1399,7 +1330,7 @@
       {
         "symbol": "PTCIL",
         "entry_price": 19076.0,
-        "stop_loss": 24503.177290164032,
+        "stop_loss": 24543.177290164032,
         "breakout_date": "2026-06-01",
         "humble_date": "2026-06-22",
         "entry_date": "2026-08-03",
@@ -1409,7 +1340,7 @@
       {
         "symbol": "PVRINOX",
         "entry_price": 1327.199951171875,
-        "stop_loss": 1531.649708680481,
+        "stop_loss": 1534.4497131194012,
         "breakout_date": "2026-07-20",
         "humble_date": "2026-09-28",
         "entry_date": "2026-10-05",
@@ -1419,7 +1350,7 @@
       {
         "symbol": "TCS",
         "entry_price": 2572.5,
-        "stop_loss": 2424.1091175937263,
+        "stop_loss": 2432.4727539573623,
         "breakout_date": "2026-10-12",
         "humble_date": "2026-11-09",
         "entry_date": "2026-11-23",
@@ -1439,7 +1370,7 @@
       {
         "symbol": "WELSPUNLIV",
         "entry_price": 189.22000122070312,
-        "stop_loss": 250.898492803096,
+        "stop_loss": 249.5984939128261,
         "breakout_date": "2026-06-15",
         "humble_date": "2026-07-27",
         "entry_date": "2026-08-17",
@@ -1449,7 +1380,7 @@
       {
         "symbol": "ZENTEC",
         "entry_price": 1793.199951171875,
-        "stop_loss": 1744.9468100623494,
+        "stop_loss": 1736.146805623429,
         "breakout_date": "2026-11-02",
         "humble_date": "2026-11-16",
         "entry_date": "2026-11-23",
