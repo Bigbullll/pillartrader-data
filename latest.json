@@ -1,48 +1,7 @@
 {
-  "last_updated": "2026-12-29T18:16:32.321091+00:00",
+  "last_updated": "2026-12-30T23:08:39.901749+00:00",
   "daily": {
-    "new_entries": [
-      {
-        "symbol": "CRAFTSMAN",
-        "entry_price": 13641.0,
-        "stop_loss": 13250.63581090288,
-        "breakout_date": "2026-12-11",
-        "humble_date": "2026-12-15",
-        "entry_date": "2026-12-29",
-        "support_level": "EMA10",
-        "breakout_high": 13830.0
-      },
-      {
-        "symbol": "CROMPTON",
-        "entry_price": 218.69000244140625,
-        "stop_loss": 215.27827439323016,
-        "breakout_date": "2026-12-21",
-        "humble_date": "2026-12-24",
-        "entry_date": "2026-12-29",
-        "support_level": "EMA10",
-        "breakout_high": 228.72000122070312
-      },
-      {
-        "symbol": "MEDANTA",
-        "entry_price": 1606.4000244140625,
-        "stop_loss": 1564.3224785127184,
-        "breakout_date": "2026-12-18",
-        "humble_date": "2026-12-22",
-        "entry_date": "2026-12-29",
-        "support_level": "EMA10",
-        "breakout_high": 1620.0
-      },
-      {
-        "symbol": "SUNPHARMA",
-        "entry_price": 2167.5,
-        "stop_loss": 2114.0371497018336,
-        "breakout_date": "2026-12-14",
-        "humble_date": "2026-12-24",
-        "entry_date": "2026-12-29",
-        "support_level": "EMA10",
-        "breakout_high": 2182.199951171875
-      }
-    ],
+    "new_entries": [],
     "humble_zone": [
       {
         "symbol": "ACE",
@@ -71,6 +30,13 @@
         "humble_date": "2026-12-24",
         "support_level": "EMA10",
         "breakout_high": 2253.699951171875
+      },
+      {
+        "symbol": "BIRET",
+        "breakout_date": "2026-12-28",
+        "humble_date": "2026-12-29",
+        "support_level": "EMA10",
+        "breakout_high": 322.989990234375
       },
       {
         "symbol": "ECLERX",
@@ -170,12 +136,6 @@
         "breakout_date": "2026-12-23",
         "support_level": "EMA10",
         "breakout_high": 1598.0
-      },
-      {
-        "symbol": "BIRET",
-        "breakout_date": "2026-12-28",
-        "support_level": "EMA10",
-        "breakout_high": 322.989990234375
       },
       {
         "symbol": "EMAMILTD",
@@ -468,13 +428,6 @@
     "new_entries": [],
     "humble_zone": [
       {
-        "symbol": "ANURAS",
-        "breakout_date": "2026-11-09",
-        "humble_date": "2026-12-21",
-        "support_level": "EMA20",
-        "breakout_high": 1451.5
-      },
-      {
         "symbol": "APOLLOTYRE",
         "breakout_date": "2026-12-07",
         "humble_date": "2026-12-28",
@@ -492,22 +445,43 @@
         "symbol": "BANKINDIA",
         "breakout_date": "2026-12-07",
         "humble_date": "2026-12-21",
-        "support_level": "EMA10",
+        "support_level": "EMA20",
         "breakout_high": 184.0
       },
       {
-        "symbol": "CUPID",
-        "breakout_date": "2026-07-06",
+        "symbol": "BBOX",
+        "breakout_date": "2026-12-07",
         "humble_date": "2026-12-28",
-        "support_level": "EMA20",
-        "breakout_high": 475.0
+        "support_level": "EMA10",
+        "breakout_high": 1165.0
       },
       {
-        "symbol": "INDHOTEL",
-        "breakout_date": "2026-10-19",
-        "humble_date": "2026-12-21",
+        "symbol": "COROMANDEL",
+        "breakout_date": "2026-11-09",
+        "humble_date": "2026-12-28",
         "support_level": "EMA10",
-        "breakout_high": 934.0999755859375
+        "breakout_high": 2141.60009765625
+      },
+      {
+        "symbol": "EIHOTEL",
+        "breakout_date": "2026-11-16",
+        "humble_date": "2026-12-28",
+        "support_level": "EMA10",
+        "breakout_high": 393.29998779296875
+      },
+      {
+        "symbol": "ICICIBANK",
+        "breakout_date": "2026-11-02",
+        "humble_date": "2026-12-28",
+        "support_level": "EMA10",
+        "breakout_high": 1685.0999755859375
+      },
+      {
+        "symbol": "IGIL",
+        "breakout_date": "2026-10-19",
+        "humble_date": "2026-12-28",
+        "support_level": "EMA10",
+        "breakout_high": 507.3500061035156
       },
       {
         "symbol": "IOC",
@@ -517,11 +491,25 @@
         "breakout_high": 151.83999633789062
       },
       {
-        "symbol": "PARADEEP",
-        "breakout_date": "2026-12-14",
-        "humble_date": "2026-12-21",
+        "symbol": "M&M",
+        "breakout_date": "2026-11-02",
+        "humble_date": "2026-12-28",
         "support_level": "EMA10",
-        "breakout_high": 163.5
+        "breakout_high": 3570.0
+      },
+      {
+        "symbol": "MARICO",
+        "breakout_date": "2026-11-02",
+        "humble_date": "2026-12-28",
+        "support_level": "EMA10",
+        "breakout_high": 972.0
+      },
+      {
+        "symbol": "MSUMI",
+        "breakout_date": "2026-11-02",
+        "humble_date": "2026-12-28",
+        "support_level": "EMA10",
+        "breakout_high": 43.06999969482422
       },
       {
         "symbol": "PNB",
@@ -566,17 +554,10 @@
         "breakout_high": 978.9000244140625
       },
       {
-        "symbol": "TRIDENT",
-        "breakout_date": "2026-12-07",
-        "humble_date": "2026-12-21",
-        "support_level": "EMA10",
-        "breakout_high": 28.579999923706055
-      },
-      {
         "symbol": "VIJAYA",
         "breakout_date": "2026-11-16",
         "humble_date": "2026-12-28",
-        "support_level": "EMA10",
+        "support_level": "EMA20",
         "breakout_high": 1663.199951171875
       }
     ],
@@ -594,12 +575,6 @@
         "breakout_high": 4568.0
       },
       {
-        "symbol": "BBOX",
-        "breakout_date": "2026-12-07",
-        "support_level": "EMA10",
-        "breakout_high": 1165.0
-      },
-      {
         "symbol": "BELRISE",
         "breakout_date": "2026-12-21",
         "support_level": "EMA10",
@@ -615,7 +590,7 @@
         "symbol": "BIOCON",
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
-        "breakout_high": 437.20001220703125
+        "breakout_high": 448.3999938964844
       },
       {
         "symbol": "BLS",
@@ -636,28 +611,16 @@
         "breakout_high": 630.0
       },
       {
-        "symbol": "COROMANDEL",
-        "breakout_date": "2026-11-09",
-        "support_level": "EMA10",
-        "breakout_high": 2141.60009765625
-      },
-      {
         "symbol": "DATAPATTNS",
         "breakout_date": "2026-12-07",
         "support_level": "EMA10",
         "breakout_high": 5390.0
       },
       {
-        "symbol": "EIHOTEL",
-        "breakout_date": "2026-11-16",
-        "support_level": "EMA10",
-        "breakout_high": 393.29998779296875
-      },
-      {
         "symbol": "ENDURANCE",
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
-        "breakout_high": 3090.5
+        "breakout_high": 3136.699951171875
       },
       {
         "symbol": "FLUOROCHEM",
@@ -675,31 +638,19 @@
         "symbol": "GLENMARK",
         "breakout_date": "2026-11-02",
         "support_level": "EMA10",
-        "breakout_high": 3355.199951171875
+        "breakout_high": 3412.5
       },
       {
         "symbol": "GROWW",
         "breakout_date": "2026-11-02",
         "support_level": "EMA10",
-        "breakout_high": 247.63999938964844
+        "breakout_high": 253.8800048828125
       },
       {
         "symbol": "HONASA",
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
         "breakout_high": 584.2000122070312
-      },
-      {
-        "symbol": "ICICIBANK",
-        "breakout_date": "2026-11-02",
-        "support_level": "EMA10",
-        "breakout_high": 1685.0999755859375
-      },
-      {
-        "symbol": "IGIL",
-        "breakout_date": "2026-10-19",
-        "support_level": "EMA10",
-        "breakout_high": 507.3500061035156
       },
       {
         "symbol": "INDGN",
@@ -720,12 +671,6 @@
         "breakout_high": 207.35000610351562
       },
       {
-        "symbol": "JUBLINGREA",
-        "breakout_date": "2026-12-21",
-        "support_level": "EMA10",
-        "breakout_high": 691.8499755859375
-      },
-      {
         "symbol": "JUBLPHARMA",
         "breakout_date": "2026-09-07",
         "support_level": "EMA10",
@@ -738,18 +683,6 @@
         "breakout_high": 4768.10009765625
       },
       {
-        "symbol": "M&M",
-        "breakout_date": "2026-11-02",
-        "support_level": "EMA10",
-        "breakout_high": 3570.0
-      },
-      {
-        "symbol": "MARICO",
-        "breakout_date": "2026-11-02",
-        "support_level": "EMA10",
-        "breakout_high": 972.0
-      },
-      {
         "symbol": "MAXHEALTH",
         "breakout_date": "2026-11-16",
         "support_level": "EMA10",
@@ -760,12 +693,6 @@
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
         "breakout_high": 839.7999877929688
-      },
-      {
-        "symbol": "MSUMI",
-        "breakout_date": "2026-11-02",
-        "support_level": "EMA10",
-        "breakout_high": 43.06999969482422
       },
       {
         "symbol": "PETRONET",
@@ -789,19 +716,13 @@
         "symbol": "SHRIPISTON",
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
-        "breakout_high": 4828.0
-      },
-      {
-        "symbol": "SJVN",
-        "breakout_date": "2026-12-21",
-        "support_level": "EMA10",
-        "breakout_high": 68.7300033569336
+        "breakout_high": 4840.0
       },
       {
         "symbol": "SONACOMS",
         "breakout_date": "2026-10-26",
         "support_level": "EMA10",
-        "breakout_high": 1016.4500122070312
+        "breakout_high": 1034.0
       },
       {
         "symbol": "SPLPETRO",
@@ -813,7 +734,7 @@
         "symbol": "SUNPHARMA",
         "breakout_date": "2026-12-14",
         "support_level": "EMA10",
-        "breakout_high": 2182.199951171875
+        "breakout_high": 2206.199951171875
       },
       {
         "symbol": "URBANCO",
@@ -824,14 +745,14 @@
       {
         "symbol": "YESBANK",
         "breakout_date": "2026-12-28",
-        "breakout_high": 21.3799991607666
+        "breakout_high": 22.020000457763672
       }
     ],
     "in_trade": [
       {
         "symbol": "ABDL",
         "entry_price": 757.7000122070312,
-        "stop_loss": 801.7441671898836,
+        "stop_loss": 801.3805308262472,
         "breakout_date": "2026-09-21",
         "humble_date": "2026-10-19",
         "entry_date": "2026-11-09",
@@ -841,7 +762,7 @@
       {
         "symbol": "ATHERENERG",
         "entry_price": 1756.0,
-        "stop_loss": 1973.7166290938635,
+        "stop_loss": 1962.8075381847725,
         "breakout_date": "2026-04-06",
         "humble_date": "2026-09-21",
         "entry_date": "2026-10-26",
@@ -851,7 +772,7 @@
       {
         "symbol": "COFORGE",
         "entry_price": 1826.0,
-        "stop_loss": 2142.7909260012298,
+        "stop_loss": 2150.6091078194117,
         "breakout_date": "2026-07-27",
         "humble_date": "2026-09-21",
         "entry_date": "2026-09-28",
@@ -861,7 +782,7 @@
       {
         "symbol": "CYIENT",
         "entry_price": 1155.5,
-        "stop_loss": 1316.3974745637693,
+        "stop_loss": 1321.4520067015535,
         "breakout_date": "2026-08-24",
         "humble_date": "2026-11-02",
         "entry_date": "2026-11-16",
@@ -871,7 +792,7 @@
       {
         "symbol": "DIVISLAB",
         "entry_price": 9780.0,
-        "stop_loss": 11980.898797937916,
+        "stop_loss": 11987.626070665188,
         "breakout_date": "2026-07-13",
         "humble_date": "2026-10-12",
         "entry_date": "2026-10-26",
@@ -881,7 +802,7 @@
       {
         "symbol": "EMCURE",
         "entry_price": 2324.800048828125,
-        "stop_loss": 2193.155556836623,
+        "stop_loss": 2191.573703143441,
         "breakout_date": "2026-11-02",
         "humble_date": "2026-12-07",
         "entry_date": "2026-12-14",
@@ -891,7 +812,7 @@
       {
         "symbol": "GLAND",
         "entry_price": 3132.800048828125,
-        "stop_loss": 3271.237553204781,
+        "stop_loss": 3279.56479042069,
         "breakout_date": "2026-05-18",
         "humble_date": "2026-10-19",
         "entry_date": "2026-11-02",
@@ -911,7 +832,7 @@
       {
         "symbol": "LAURUSLABS",
         "entry_price": 2405.5,
-        "stop_loss": 2588.244435049485,
+        "stop_loss": 2544.535361896076,
         "breakout_date": "2026-05-04",
         "humble_date": "2026-10-19",
         "entry_date": "2026-10-26",
@@ -921,12 +842,32 @@
       {
         "symbol": "LENSKART",
         "entry_price": 678.2000122070312,
-        "stop_loss": 709.9772367540922,
+        "stop_loss": 715.3408731177286,
         "breakout_date": "2026-08-31",
         "humble_date": "2026-10-12",
         "entry_date": "2026-10-26",
         "support_level": "EMA10",
         "breakout_high": 725.0
+      },
+      {
+        "symbol": "PTCIL",
+        "entry_price": 19076.0,
+        "stop_loss": 25178.75187666254,
+        "breakout_date": "2026-06-01",
+        "humble_date": "2026-06-22",
+        "entry_date": "2026-08-03",
+        "support_level": "EMA10",
+        "breakout_high": 19851.0
+      },
+      {
+        "symbol": "PVRINOX",
+        "entry_price": 1327.199951171875,
+        "stop_loss": 1594.5946036056403,
+        "breakout_date": "2026-07-20",
+        "humble_date": "2026-09-28",
+        "entry_date": "2026-10-05",
+        "support_level": "EMA10",
+        "breakout_high": 1357.800048828125
       },
       {
         "symbol": "THELEELA",
@@ -941,22 +882,12 @@
       {
         "symbol": "WELSPUNLIV",
         "entry_price": 189.22000122070312,
-        "stop_loss": 263.82095668890196,
+        "stop_loss": 264.2118646700809,
         "breakout_date": "2026-06-15",
         "humble_date": "2026-07-27",
         "entry_date": "2026-08-17",
         "support_level": "EMA10",
         "breakout_high": 174.97000122070312
-      },
-      {
-        "symbol": "ZENTEC",
-        "entry_price": 1793.199951171875,
-        "stop_loss": 1817.1521043239472,
-        "breakout_date": "2026-11-02",
-        "humble_date": "2026-11-16",
-        "entry_date": "2026-11-23",
-        "support_level": "EMA10",
-        "breakout_high": 1805.699951171875
       }
     ]
   }
